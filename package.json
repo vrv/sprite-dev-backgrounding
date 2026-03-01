@@ -1,0 +1,13 @@
+{
+  "name": "sprites-dev-repro",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "repro": "tsx src/repro.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
